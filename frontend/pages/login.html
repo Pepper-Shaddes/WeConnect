@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeConnect - Connexion</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>WeConnect</h1>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="register.html">Inscription</a>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+
+        <h2>Bienvenue !</h2>
+        <p>Connecte-toi à ton compte WeConnect.</p>
+
+        <form id="login-form">
+
+            <input
+                type="text"
+                id="login-username"
+                placeholder="Nom d'utilisateur"
+                required
+            >
+
+            <input
+                type="password"
+                id="login-password"
+                placeholder="Mot de passe"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Se connecter</button>
+
+        </form>
+
+        <p id="login-message"></p>
+
+        <p>
+            Pas encore de compte ?
+            <a href="register.html">Inscris-toi</a>
+        </p>
+
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeConnect - Mon profil</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <a href="../index.html" class="sidebar-logo">
+                WeConnect
+            </a>
+
+            <nav id="main-nav">
+
+                <a href="../index.html" class="nav-item">
+                    <span class="nav-icon">⌂</span>
+                    <span>Accueil</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">✉</span>
+                    <span>Messages</span>
+                </a>
+
+                <a href="./profile.html" class="nav-item active">
+                    <span class="nav-icon">◉</span>
+                    <span>Mon profil</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="./profile.html" class="nav-user">
+                    <span class="nav-avatar" id="sidebar-avatar">E</span>
+
+                    <span class="nav-user-info">
+                        <strong id="sidebar-username">Mon profil</strong>
+                        <small>Voir mon profil</small>
+                    </span>
+                </a>
+
+                <button
+                    type="button"
+                    id="logout-link"
+                    class="logout-button"
+                >
+                    Déconnexion
+                </button>
+
+            </div>
+
+        </aside>
+
+        <!-- CONTENU PRINCIPAL -->
+        <main class="main-content">
+
+            <div class="profile-page">
+
+                <section class="profile-card">
+
+                    <div class="profile-cover"></div>
+
+                    <div class="profile-information">
+
+                        <div class="profile-avatar" id="profile-avatar">
+                            E
+                        </div>
+
+                        <h2 id="profile-username">Chargement...</h2>
+
+                        <p id="profile-email" class="profile-email"></p>
+
+                        <p id="profile-joined" class="profile-joined"></p>
+
+                        <div class="profile-stats">
+                            <div>
+                                <strong id="posts-count">0</strong>
+                                <span>Publications</span>
+                            </div>
+                        </div>
+
+                        <div class="profile-bio">
+                            <h3>À propos de moi</h3>
+                            <p id="profile-bio-text">
+                                Chargement...
+                            </p>
+                        </div>
+
+                        <form id="bio-form" class="bio-form">
+
+                            <label for="bio-input">
+                                Modifier ma présentation
+                            </label>
+
+                            <textarea
+                                id="bio-input"
+                                maxlength="500"
+                                placeholder="Présente-toi à la communauté..."
+                            ></textarea>
+
+                            <button type="submit" id="save-bio">
+                                Enregistrer les modifications
+                            </button>
+
+                            <p id="profile-message"></p>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+                <section class="profile-posts-section">
+
+                    <h2>Mes publications</h2>
+
+                    <div id="profile-posts">
+                        <p>Chargement des publications...</p>
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../js/profile.js"></script>
+
+</body>
+</html>
